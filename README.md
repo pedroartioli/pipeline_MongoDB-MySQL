@@ -1,8 +1,5 @@
-Com certeza. Aqui está o código formatado exatamente como ele deve aparecer no seu arquivo README.md.
 
-Você pode copiar o conteúdo abaixo, criar um arquivo chamado README.md na raiz do seu repositório e colar.
 
-Markdown
 # Data Pipeline: E-Commerce ETL (MongoDB to MySQL)
 
 This project demonstrates a complete **End-to-End ETL (Extract, Transform, Load)** pipeline built with Python. It automates the process of ingesting raw JSON-like data from a NoSQL source, applying business logic and data cleaning, and loading it into a structured SQL environment for BI analysis.
